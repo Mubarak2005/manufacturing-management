@@ -1,4 +1,4 @@
-# FlowForge MRP — Phase 2: Work Orders & Actual Production
+# FlowForge MRP — Manufacturing Management 
 
 A manufacturing ERP/MRP web app. **Problem Statement: "Manufacturing – From Order to Output, All in One Flow."**
 
