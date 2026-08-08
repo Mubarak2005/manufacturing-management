@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-50 text-ink-900 antialiased;
+  font-feature-settings: 'cv11', 'ss01';
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d5d9e2 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #d5d9e2;
+  border-radius: 999px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700 shadow-sm;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-ink-700 border border-ink-200 hover:bg-ink-50 shadow-sm;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 shadow-sm;
+  }
+  .btn-ghost {
+    @apply btn text-ink-600 hover:bg-ink-100;
+  }
+  .card {
+    @apply bg-white rounded-xl border border-ink-100 shadow-card;
+  }
+  .input {
+    @apply w-full rounded-lg border border-ink-200 bg-white px-3 py-2 text-sm text-ink-900 placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition-shadow;
+  }
+  .label {
+    @apply block text-xs font-medium text-ink-600 mb-1.5;
+  }
+  .select {
+    @apply input appearance-none bg-no-repeat pr-8;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+  .table-wrap {
+    @apply overflow-x-auto rounded-xl border border-ink-100;
+  }
+  table {
+    @apply w-full text-sm;
+  }
+  thead th {
+    @apply bg-ink-50 text-left text-xs font-semibold uppercase tracking-wide text-ink-500 px-4 py-3 border-b border-ink-100 whitespace-nowrap;
+  }
+  tbody td {
+    @apply px-4 py-3 border-b border-ink-50 text-ink-800 whitespace-nowrap;
+  }
+  tbody tr:last-child td {
+    @apply border-b-0;
+  }
+  tbody tr {
+    @apply hover:bg-ink-50/60 transition-colors;
+  }
+}
